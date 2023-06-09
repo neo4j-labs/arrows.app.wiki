@@ -1,5 +1,3 @@
-# Neo4j Arrows - Project Management
+# Arrows - Project Wiki
 
-1. Product Strategy
-2. Quarterly Planning
-
+This is the open source project where https://arrows.app is developed.
