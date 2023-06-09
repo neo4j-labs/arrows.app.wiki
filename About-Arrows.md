@@ -1,7 +1,14 @@
 Arrows is a graph drawing application. 
 
-# What's a "graph"?
+## What's a "graph"?
 
-We mean a representation of connected data, like a `(Person)-[knows]->(anotherPerson)`.
+By graph we mean a representation of connected data, like a `(Person)-[knows]->(anotherPerson)`. The drawings look like diagrams that promintently feature circular "nodes" for things like `Person` connected by "arrows" for aspects like `knows`. 
 
-# Product 
+
+## What's Arrows good for?
+
+- graph data examples
+- graph model illustrations
+- general diagrams
+- game level planning
+
